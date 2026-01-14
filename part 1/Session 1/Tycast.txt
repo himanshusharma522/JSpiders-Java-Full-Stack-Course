@@ -1,0 +1,29 @@
+class Tycast
+{
+	public static void main(String[] args)
+	{
+	//widening Byte into Short
+	byte a=3;
+	short h=t;
+	System.out.println("short value:"+3);
+	System.out.println("short value:"+t);
+
+
+
+
+
+
+
+	}
+
+
+
+
+
+
+
+
+
+
+
+}

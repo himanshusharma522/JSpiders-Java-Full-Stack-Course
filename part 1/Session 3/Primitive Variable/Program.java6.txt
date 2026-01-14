@@ -1,0 +1,13 @@
+class Program6
+{
+	public static void main(String[] args)
+	{
+	boolean ismarried = false;
+	boolean isstudent = true;
+	boolean isteacher = false;
+	boolean ispassed = true;
+	boolean isparent = true;
+	
+	System.out.println("Boolean datatype declearation is successfully");
+	}
+}

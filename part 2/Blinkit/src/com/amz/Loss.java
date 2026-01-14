@@ -1,0 +1,10 @@
+package com.amz;
+
+public class Loss {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

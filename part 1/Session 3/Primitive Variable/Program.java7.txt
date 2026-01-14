@@ -1,0 +1,13 @@
+class Program6
+{
+	public static void main(String[] args)
+	{
+	boolean is_married = false;
+	boolean is_student = true;
+	boolean is_teacher = false;
+	boolean is_passed = true;
+	boolean is-parent = true;
+	
+	System.out.println("Boolean datatype declaration is successfully");
+	}
+}

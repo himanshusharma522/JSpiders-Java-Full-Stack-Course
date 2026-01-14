@@ -1,0 +1,9 @@
+INDEX VERSION 1.134+D:\java Qspider\part 2\.metadata\.plugins\org.eclipse.jdt.core
+587679383.index
+3908143662.index
+3482391873.index
+1865797976.index
+3610954371.index
+1311535199.index
+4243003517.index
+4094790321.index

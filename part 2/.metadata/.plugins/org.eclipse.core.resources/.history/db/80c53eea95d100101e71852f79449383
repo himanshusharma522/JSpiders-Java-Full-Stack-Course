@@ -1,0 +1,10 @@
+package com.wrapperclass;
+
+public class B {
+	public static void main(String[] args) {
+		Integer i=128;
+		Integer j=128;
+		System.out.println(i==j);
+	}
+
+}
